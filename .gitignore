@@ -1,0 +1,4 @@
+data/raw/creditcard.csv
+data/processed/cleaned_creditcard.csv
+data/processed/train.csv
+data/processed/test.csv
