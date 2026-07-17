@@ -109,11 +109,22 @@ Fraud Prediction Dashboard
 
 ---
 
+
+
 # 📂 Dataset
 
-Dataset Used:
+This project uses the **Credit Card Fraud Detection Dataset** from Kaggle.
 
-**Credit Card Fraud Detection Dataset**
+**Dataset Link:**
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+> Note:
+> The dataset is not included in this repository because GitHub has a 100 MB file size limit.
+> Please download the dataset from Kaggle and place it in the following directory:
+
+```
+data/raw/creditcard.csv
+```
 
 Features:
 
@@ -255,15 +266,12 @@ joblib
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Adarsh Verma**
 
-B.Tech Computer Science Engineering
-
-Maharana Pratap Group of Institutions
-
-Kanpur, Uttar Pradesh
+- GitHub: https://github.com/A-coder777
+- LinkedIn: https://www.linkedin.com/in/adarshverma777?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
