@@ -35,7 +35,7 @@ An AI-based web application that detects fraudulent credit card transactions usi
 Financial_project/
 │
 ├── dashboard/
-│   └── app.py
+│   └── app_fixed.py
 │
 ├── data/
 │   ├── raw/
@@ -163,7 +163,7 @@ pip install -r requirements.txt
 Run the Streamlit application
 
 ```bash
-python -m streamlit run dashboard/app.py
+python -m streamlit run dashboard/app_fixed.py
 ```
 
 ---
